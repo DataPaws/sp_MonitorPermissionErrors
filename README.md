@@ -26,7 +26,7 @@ Details Included:
   - Latest occurrence time
 
 # Filtering
-Filters are fully customizable and stored in the ``` dbo.MonitorPermissionErrorsFilters ``` by default.
+Filters are fully customizable and stored in the ``` dbo.MonitorPermissionErrorsFilters ``` table by default.
 
 Filters are evaluated in the following order:
 1. INCLUDE filters (if any exist)
